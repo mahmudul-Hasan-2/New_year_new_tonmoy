@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Work Sans", sans-serif;
+}
+
+/* Shared Class */
+.btn {
+    padding: 20px 35px;
+    background: rgba(241, 91, 34, 1);
+    color: #fff;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Main Class or ID */
+
+#hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-top: 196px;
+    padding-right: 230px;
+    background: url("images/banner/banner1.png") no-repeat;
+    background-size: 100%;
+    padding-bottom: 150px;
+}
+
+.hero-content {
+    text-align: right;
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 57px;
+    margin-bottom: 26px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #484848;
+    font-weight: 400;
+    margin-bottom: 28px;
+}
+
+#about-section {
+    padding-top: 130px;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1072px;
+    margin: 0 auto;
+    gap: 87px;
+}
+
+.about-img img {
+    height: 530px;
+}
+
+.about-content {
+    max-width: 417px;
+}
+
+.about-content h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #151414;
+    margin-bottom: 24px;
+}
+
+.about-content .about-details {
+    font-size: 16px;
+    color: #444343;
+    margin-bottom: 16px; 
+    line-height: 26px;
+}
+
+.about-content .about-list {
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #444343;
+}
+
+#plan-section {
+    padding-top: 142px;
+}
+
+.plan-container {
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+.card-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card {
+    border: none;
+    text-align: center;
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    font-size: 28px;
+    margin-bottom: 16px;
+    color: #151414;
+}
+
+.card p {
+    font-size: 23px;
+    color: #737272;
+}
+
+#banner-section {
+    background:url("images/gradient3.png"), url("images/watch.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    margin-top: 130px;
+    padding-left: 65px;
+    padding-top: 69px;
+    padding-bottom: 69px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.banner-content h2 {
+    max-width: 459px;
+    font-size: 40px;
+    color: #FFFFFF;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+footer {
+    margin-top: 155px;
+    padding-top: 105px;
+    padding-bottom: 155px;
+    background: black;
+    color: #fff;
+}
+
+.footer-container {
+    width: 71%;
+    width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-content {
+    max-width: 485px;
+}
+
+.footer-content h1 {
+    font-size: 45px;
+    color: #F8F8F8;
+    margin-bottom: 16px;
+}
+
+.footer-content p{
+    font-size: 16px;
+    color: white;
+    margin-bottom: 24px;
+    line-height: 26px;
+}
+
+.footer-content .footer-details {
+    margin-bottom: 16px;
+}
+
+.icons img {
+    margin-right: 17px;
+    cursor: pointer;
+}
+
+form h3 {
+    font-size: 25px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 31px;
+}
+
+input[type="email"] {
+    width: 325px;
+    height: 64px;
+    padding-left: 24px;
+    background: #000;
+    border: 2px solid #fff;
+    font-size: 18px;
+    color: #fff;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+input[type="submit"] {
+    background: #FFFFFF;
+    color: #F15B22;
+}
